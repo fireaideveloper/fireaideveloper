@@ -7,17 +7,6 @@
 
 <div align="center">
   <img src="./assets/hero.svg" alt="Kirill Ivanov — AI / ML Developer. Adaptive neural network." width="100%" />
-  <br />
-  <img src="./assets/terminal.svg" alt="Current engineering focus: secure MCP tooling, computer vision, ML optimization and SherlockPC." width="100%" />
-
-  <br />
-
-  <p>
-    <a href="#featured-projects"><img src="https://img.shields.io/badge/EXPLORE-PROJECTS-A78BFA?style=for-the-badge&amp;labelColor=101326" alt="Explore projects" /></a>
-    <a href="#achievements"><img src="https://img.shields.io/badge/EXPLORE-ACHIEVEMENTS-38BDF8?style=for-the-badge&amp;labelColor=101326" alt="Competition results and certificates" /></a>
-    <a href="#open-datasets"><img src="https://img.shields.io/badge/OPEN-DATASETS-34D399?style=for-the-badge&amp;labelColor=101326" alt="Open datasets on Kaggle and Hugging Face" /></a>
-    <a href="https://github.com/fireaideveloper?tab=repositories"><img src="https://img.shields.io/badge/GITHUB-REPOSITORIES-8B5CF6?style=for-the-badge&amp;logo=github&amp;logoColor=white&amp;labelColor=101326" alt="Browse GitHub repositories" /></a>
-  </p>
 
   <p>
     <b>Machine Learning</b> &nbsp;·&nbsp; <b>Computer Vision</b> &nbsp;·&nbsp; <b>NLP &amp; LLMs</b> &nbsp;·&nbsp; <b>AI Agents</b>
@@ -81,10 +70,6 @@ Competition results, engineering outcomes and supporting documents.
 | **MTS True Tech Hack**<br/><sub>ML validation · 2026</sub> | **Finalist / Top 15** · F1 0.68 → 0.84 · Manual review −40% | [Certificate](./achievements/certificate-МТС-True-Tech-Hack-2026.pdf) |
 | **IT Academy Hackathon — Find Yourself in Big Data**<br/><sub>Video OCR · 2026</sub> | Recall **67% → 89%** · Runtime **15 → 6 min** | [Participation certificate](./achievements/%D0%A5%D0%B0%D0%BA%D0%B0%D1%82%D0%BE%D0%BD_%D0%98%D0%A2_%D0%90%D0%BA%D0%B0%D0%B4%D0%B5%D0%BC%D0%B8%D0%B8_2026_%D0%A1%D0%B5%D1%80%D1%82%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%82_%D1%83%D1%87%D0%B0%D1%81%D1%82%D0%BD%D0%B8%D0%BA%D0%B0_%D0%A5%D0%B0%D0%BA%D0%B0%D1%82%D0%BE%D0%BD%D0%B0_%D0%98%D0%A2_%D0%90%D0%BA%D0%B0%D0%B4%D0%B5%D0%BC%D0%B8%D0%B8.pdf) |
 
-<div align="center">
-  <a href="./achievements/"><img src="https://img.shields.io/badge/BROWSE-ALL_ORIGINAL_DOCUMENTS-A78BFA?style=for-the-badge&amp;logo=github&amp;logoColor=white&amp;labelColor=101326" alt="Browse original certificates, diplomas and competition results" /></a>
-  <p><sub>Competition documentation and certificates are stored as PDFs in this repository. Engineering metrics reflect reported project results.</sub></p>
-</div>
 
 ## Open datasets
 
@@ -129,5 +114,5 @@ Competition results, engineering outcomes and supporting documents.
   <p>
     <img src="https://vbr.nathanchung.dev/badge?page_id=fireaideveloper.fireaideveloper&amp;color=8B3FA8&amp;lcolor=141321&amp;style=flat-square&amp;text=VISITORS" alt="Profile visitors" />
   </p>
-  <sub>© 2026 Kirill Ivanov · Moscow · RTU MIREA</sub>
+
 </div>
