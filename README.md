@@ -35,14 +35,6 @@ I develop **practical AI and data-driven systems**, focusing on computer vision,
 
 I enjoy turning complex problems into measurable improvements — faster inference and data processing, stronger model quality, and more reliable developer tooling.
 
-## Impact at a glance
-
-<div align="center">
-  <img src="./assets/impact.svg" width="100%" alt="ArenaData Top 6; X5 Top 13/350 and Top 23/300; MTS True Tech Hack Top 15; 1000+ dataset downloads; 4.3× inference speedup; OCR recall 89%; international essay contest first place; Stepik neural networks and computer vision certificate." />
-</div>
-
-<sub>Competition placements and engineering outcomes are detailed in the [Achievements](#achievements) section below. Animated counters illustrate reported results, not live measurements.</sub>
-
 ## Featured projects
 
 <table>
@@ -56,8 +48,8 @@ I enjoy turning complex problems into measurable improvements — faster inferen
       <sub>2026 — Present</sub>
     </td>
     <td width="50%" valign="top">
-      <h3>🔎 SherlockPC</h3>
-      <p><img src="./assets/project-sherlock.svg" alt="Illustrative local system telemetry, AI analysis, and diagnostics pipeline." width="100%" /></p>
+      <h3>🔎 <a href="https://github.com/fireaideveloper/SherlockPC">SherlockPC</a></h3>
+      <p><a href="https://github.com/fireaideveloper/SherlockPC"><img src="./assets/project-sherlock.svg" alt="Illustrative local system telemetry, AI analysis, and diagnostics pipeline." width="100%" /></a></p>
       <p><img src="https://img.shields.io/badge/STATUS-ACTIVE-A78BFA?style=flat-square&amp;labelColor=101326" alt="Active development" /></p>
       <p>A local AI assistant for system monitoring, behavioral analysis, and diagnostics, built around actionable on-device signals.</p>
       <p><code>Python</code> <code>psutil</code> <code>SQLite</code> <code>OpenCV</code> <code>OCR</code></p>
@@ -76,10 +68,10 @@ A selection of competition results, engineering outcomes, and their **original s
 | :--- | :--- | :--- |
 | 🎓 **Stepik — Neural Networks and Computer Vision** <br/><sub>Course certificate · Russian and English editions</sub> | **Course completion** · Neural networks and computer vision | [📄 Russian certificate](./achievements/stepik-certificate-50352-027e10e.pdf) · [📄 English certificate](./achievements/stepik-certificate-50352-027e10e_en.pdf) |
 | 🏆 **IV International English Essay Contest** <br/><sub>2025 · English-language essay on social media and digital addiction</sub> | **1st place · 1st Degree Diploma** | [📄 View diploma](./achievements/diploma-KGEU-1st-degree-2025.pdf) |
-| 🧠 **ArenaData** <br/><sub>2026 · Named entity recognition</sub> | **Top 6** · Precision **0.94** · Recall **0.91** · **4.3× faster** | [📄 Certificate](./achievements/ARENADATA_certificate.pdf) |
-| 📈 **X5 Growth Gradient** <br/><sub>2026 · Time-series forecasting</sub> | **Round 1: Top 13 / 350**, RMSE **0.093** <br/> **Round 2: Top 23 / 300** | [📄 R1 results](./achievements/%D0%A0%D0%B5%D0%B7%D1%83%D0%BB%D1%8C%D1%82%D0%B0%D1%82%D1%8B%201%20%D1%8D%D1%82%D0%B0%D0%BF%D0%B0%20%D0%93%D1%80%D0%B0%D0%B4%D0%B8%D0%B5%D0%BD%D1%82%20%D1%80%D0%BE%D1%81%D1%82%D0%B0.pdf) · [📄 R2 results](./achievements/%D0%A0%D0%B5%D0%B7%D1%83%D0%BB%D1%8C%D1%82%D0%B0%D1%82%D1%8B%202%20%D1%8D%D1%82%D0%B0%D0%BF%D0%B0%20%D0%93%D1%80%D0%B0%D0%B4%D0%B8%D0%B5%D0%BD%D1%82%D0%B0%20%D1%80%D0%BE%D1%81%D1%82%D0%B0.pdf) |
-| ⚙️ **MTS True Tech Hack** <br/><sub>2026 · ML validation and architecture</sub> | **Finalist / Top 15** · F1 **0.68 → 0.84** · Manual review **−40%** | [📄 Certificate](./achievements/certificate-МТС-True-Tech-Hack-2026.pdf) |
-| 👁️ **IT Academy Hackathon — Find Yourself in Big Data** <br/><sub>2026 · Video OCR and parallel processing</sub> | Recall **67% → 89%** · Runtime **15 → 6 min** | [📄 Participation certificate](./achievements/%D0%A5%D0%B0%D0%BA%D0%B0%D1%82%D0%BE%D0%BD_%D0%98%D0%A2_%D0%90%D0%BA%D0%B0%D0%B4%D0%B5%D0%BC%D0%B8%D0%B8_2026_%D0%A1%D0%B5%D1%80%D1%82%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%82_%D1%83%D1%87%D0%B0%D1%81%D1%82%D0%BD%D0%B8%D0%BA%D0%B0_%D0%A5%D0%B0%D0%BA%D0%B0%D1%82%D0%BE%D0%BD%D0%B0_%D0%98%D0%A2_%D0%90%D0%BA%D0%B0%D0%B4%D0%B5%D0%BC%D0%B8%D0%B8.pdf) |
+| 🧠 **ArenaData** <br/><sub>2026 · Named entity recognition</sub> | <img src="./assets/achievement-arena.svg" alt="Top 6; precision 0.94; recall 0.91; 4.3× faster" width="320" /> | [📄 Certificate](./achievements/ARENADATA_certificate.pdf) |
+| 📈 **X5 Growth Gradient** <br/><sub>2026 · Time-series forecasting</sub> | <img src="./assets/achievement-x5.svg" alt="Round 1: Top 13 / 350, RMSE 0.093; Round 2: Top 23 / 300" width="320" /> | [📄 R1 results](./achievements/%D0%A0%D0%B5%D0%B7%D1%83%D0%BB%D1%8C%D1%82%D0%B0%D1%82%D1%8B%201%20%D1%8D%D1%82%D0%B0%D0%BF%D0%B0%20%D0%93%D1%80%D0%B0%D0%B4%D0%B8%D0%B5%D0%BD%D1%82%20%D1%80%D0%BE%D1%81%D1%82%D0%B0.pdf) · [📄 R2 results](./achievements/%D0%A0%D0%B5%D0%B7%D1%83%D0%BB%D1%8C%D1%82%D0%B0%D1%82%D1%8B%202%20%D1%8D%D1%82%D0%B0%D0%BF%D0%B0%20%D0%93%D1%80%D0%B0%D0%B4%D0%B8%D0%B5%D0%BD%D1%82%D0%B0%20%D1%80%D0%BE%D1%81%D1%82%D0%B0.pdf) |
+| ⚙️ **MTS True Tech Hack** <br/><sub>2026 · ML validation and architecture</sub> | <img src="./assets/achievement-mts.svg" alt="Finalist / Top 15; F1 0.68 to 0.84; manual review −40%" width="320" /> | [📄 Certificate](./achievements/certificate-МТС-True-Tech-Hack-2026.pdf) |
+| 👁️ **IT Academy Hackathon — Find Yourself in Big Data** <br/><sub>2026 · Video OCR and parallel processing</sub> | <img src="./assets/achievement-ocr.svg" alt="Recall 67% to 89%; runtime 15 to 6 min" width="320" /> | [📄 Participation certificate](./achievements/%D0%A5%D0%B0%D0%BA%D0%B0%D1%82%D0%BE%D0%BD_%D0%98%D0%A2_%D0%90%D0%BA%D0%B0%D0%B4%D0%B5%D0%BC%D0%B8%D0%B8_2026_%D0%A1%D0%B5%D1%80%D1%82%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%82_%D1%83%D1%87%D0%B0%D1%81%D1%82%D0%BD%D0%B8%D0%BA%D0%B0_%D0%A5%D0%B0%D0%BA%D0%B0%D1%82%D0%BE%D0%BD%D0%B0_%D0%98%D0%A2_%D0%90%D0%BA%D0%B0%D0%B4%D0%B5%D0%BC%D0%B8%D0%B8.pdf) |
 
 <div align="center">
   <a href="./achievements/"><img src="https://img.shields.io/badge/BROWSE-ALL_ORIGINAL_DOCUMENTS-A78BFA?style=for-the-badge&amp;logo=github&amp;logoColor=white&amp;labelColor=101326" alt="Browse original certificates, diplomas and competition results" /></a>
@@ -91,8 +83,8 @@ A selection of competition results, engineering outcomes, and their **original s
 <table>
   <tr>
     <td valign="top" width="70%">
-      <h3>📦 <a>SherlockBench — Windows Workload Telemetry</a></h3>
-      <p>My dataset has reached <b>1000+ combined downloads</b> across <b>Kaggle</b> and <b>Hugging Face</b>. Explore the dataset directly on either platform.</p>
+      <h3>📦 SherlockBench — Windows Workload Telemetry</h3>
+      <p>An open Windows workload telemetry dataset, available on <b>Kaggle</b> and <b>Hugging Face</b>.</p>
       <p><a href="https://www.kaggle.com/datasets/fireaideveloper/sherlockbench-windows-workload-telemetry">View on Kaggle ↗</a> &nbsp;·&nbsp; <a href="https://huggingface.co/datasets/fireaideveloper/SherlockBench">View on Hugging Face ↗</a></p>
     </td>
     <td align="center" valign="middle" width="30%">
