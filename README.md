@@ -92,15 +92,19 @@ A selection of competition results, engineering outcomes, and their **original s
 
 ## Open datasets
 
-<div align="center">
-  <img src="./assets/sherlockbench.svg" alt="SherlockBench telemetry and dataset distribution workflow." width="100%" />
-  <p>
-    <a href="https://www.kaggle.com/datasets/fireaideveloper/sherlockbench-windows-workload-telemetry"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fwww.kaggle.com%2Fapi%2Fv1%2Fdatasets%2Flist%3Fsearch%3Dsherlockbench-windows-workload-telemetry&amp;query=%24%5B%3F(%40.ref%3D%3D'fireaideveloper%2Fsherlockbench-windows-workload-telemetry')%5D.downloadCount&amp;label=Kaggle%20downloads&amp;color=38BDF8&amp;style=flat-square&amp;cacheSeconds=3600" alt="Kaggle downloads (API)" /></a>
-    <a href="https://huggingface.co/datasets/fireaideveloper/SherlockBench"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fhuggingface.co%2Fapi%2Fdatasets%2Ffireaideveloper%2FSherlockBench%3Fexpand%5B%5D%3DdownloadsAllTime&amp;query=%24.downloadsAllTime&amp;label=HF%20all-time%20downloads&amp;color=A78BFA&amp;style=flat-square&amp;cacheSeconds=3600" alt="Hugging Face all-time downloads (API)" /></a>
-  </p>
-  <p><a href="https://www.kaggle.com/datasets/fireaideveloper/sherlockbench-windows-workload-telemetry">View on Kaggle ↗</a> &nbsp;·&nbsp; <a href="https://huggingface.co/datasets/fireaideveloper/SherlockBench">View on Hugging Face ↗</a></p>
-  <sub>Download badges query public APIs and are cached by Shields.io; provider errors may temporarily make a count unavailable. The previously reported combined milestone was 1000+ downloads.</sub>
-</div>
+<table>
+  <tr>
+    <td valign="top" width="70%">
+      <h3>📦 SherlockBench — Windows Workload Telemetry</h3>
+      <p>An open Windows workload telemetry dataset, available on <b>Kaggle</b> and <b>Hugging Face</b>.</p>
+      <p><a href="https://www.kaggle.com/datasets/fireaideveloper/sherlockbench-windows-workload-telemetry">View on Kaggle ↗</a> &nbsp;·&nbsp; <a href="https://huggingface.co/datasets/fireaideveloper/SherlockBench">View on Hugging Face ↗</a></p>
+    </td>
+    <td align="center" valign="middle" width="30%">
+      <strong>1000+<br/>DOWNLOADS</strong><br/>
+      <sub>Combined across both platforms</sub>
+    </td>
+  </tr>
+</table>
 
 
 <div align="center">
