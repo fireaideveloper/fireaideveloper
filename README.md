@@ -35,6 +35,10 @@ I develop **practical AI and data-driven systems**, focusing on computer vision,
 
 I enjoy turning complex problems into measurable improvements — faster inference and data processing, stronger model quality, and more reliable developer tooling.
 
+<div align="center">
+  <img src="./assets/ml-pipeline.svg" alt="ML engineering pipeline: data preparation, training, evaluation, optimization and deployment." width="100%" />
+</div>
+
 ## Featured projects
 
 <table>
@@ -42,7 +46,15 @@ I enjoy turning complex problems into measurable improvements — faster inferen
     <td width="50%" valign="top">
       <h3>🔗 <a href="https://github.com/fireaideveloper/GitHub-AI-MCP">GitHub AI MCP</a></h3>
       <p><a href="https://github.com/fireaideveloper/GitHub-AI-MCP"><img src="./assets/project-mcp.svg" alt="Illustrative request flow from AI agent through MCP server to GitHub and back." width="100%" /></a></p>
-      <p><img src="https://img.shields.io/badge/STATUS-ACTIVE-38BDF8?style=flat-square&amp;labelColor=101326" alt="Active development" /></p>
+      <p>
+        <a href="https://pypi.org/project/github-ai-mcp/"><img src="https://img.shields.io/pypi/v/github-ai-mcp?style=flat-square&amp;label=PyPI&amp;color=38BDF8" alt="Current PyPI package version" /></a>
+        <a href="https://registry.modelcontextprotocol.io/v0.1/servers?search=io.github.fireaideveloper%2Fgithub-ai-mcp"><img src="https://img.shields.io/badge/MCP-Official_Registry-A78BFA?style=flat-square" alt="Official MCP Registry" /></a>
+        <a href="https://glama.ai/mcp/servers/fireaideveloper/GitHub-AI-MCP"><img src="https://img.shields.io/badge/Glama-Server_directory-34D399?style=flat-square" alt="Glama listing" /></a>
+        <a href="https://github.com/fireaideveloper/GitHub-AI-MCP/actions/workflows/python-ci.yml"><img src="https://github.com/fireaideveloper/GitHub-AI-MCP/actions/workflows/python-ci.yml/badge.svg?branch=main" alt="Python checks" /></a>
+        <a href="https://github.com/fireaideveloper/GitHub-AI-MCP/actions/workflows/codeql.yml"><img src="https://github.com/fireaideveloper/GitHub-AI-MCP/actions/workflows/codeql.yml/badge.svg?branch=main" alt="CodeQL" /></a>
+        <a href="https://github.com/fireaideveloper/GitHub-AI-MCP/actions/workflows/security.yml"><img src="https://github.com/fireaideveloper/GitHub-AI-MCP/actions/workflows/security.yml/badge.svg?branch=main" alt="Security regressions" /></a>
+        <a href="https://github.com/fireaideveloper/GitHub-AI-MCP/actions/workflows/dependency-audit.yml"><img src="https://github.com/fireaideveloper/GitHub-AI-MCP/actions/workflows/dependency-audit.yml/badge.svg?branch=main" alt="Dependency audit" /></a>
+      </p>
       <p>A security-focused GitHub MCP integration for AI agents: repository operations, task branches, code review, and pull-request workflows.</p>
       <p><code>Python</code> <code>MCP</code> <code>Git</code> <code>GitHub API</code> <code>SQLite</code></p>
       <sub>2026 — Present</sub>
@@ -66,12 +78,12 @@ A selection of competition results, engineering outcomes, and their **original s
 
 | Competition / Project | Highlights | Evidence |
 | :--- | :--- | :--- |
-| 🎓 **Stepik — Neural Networks and Computer Vision** <br/><sub>Course certificate · Russian and English editions</sub> | **Course completion** · Neural networks and computer vision | [📄 Russian certificate](./achievements/stepik-certificate-50352-027e10e.pdf) · [📄 English certificate](./achievements/stepik-certificate-50352-027e10e_en.pdf) |
-| 🏆 **IV International English Essay Contest** <br/><sub>2025 · English-language essay on social media and digital addiction</sub> | **1st place · 1st Degree Diploma** | [📄 View diploma](./achievements/diploma-KGEU-1st-degree-2025.pdf) |
-| 🧠 **ArenaData** <br/><sub>2026 · Named entity recognition</sub> | <img src="./assets/achievement-arena.svg" alt="Top 6; precision 0.94; recall 0.91; 4.3× faster" width="320" /> | [📄 Certificate](./achievements/ARENADATA_certificate.pdf) |
-| 📈 **X5 Growth Gradient** <br/><sub>2026 · Time-series forecasting</sub> | <img src="./assets/achievement-x5.svg" alt="Round 1: Top 13 / 350, RMSE 0.093; Round 2: Top 23 / 300" width="320" /> | [📄 R1 results](./achievements/%D0%A0%D0%B5%D0%B7%D1%83%D0%BB%D1%8C%D1%82%D0%B0%D1%82%D1%8B%201%20%D1%8D%D1%82%D0%B0%D0%BF%D0%B0%20%D0%93%D1%80%D0%B0%D0%B4%D0%B8%D0%B5%D0%BD%D1%82%20%D1%80%D0%BE%D1%81%D1%82%D0%B0.pdf) · [📄 R2 results](./achievements/%D0%A0%D0%B5%D0%B7%D1%83%D0%BB%D1%8C%D1%82%D0%B0%D1%82%D1%8B%202%20%D1%8D%D1%82%D0%B0%D0%BF%D0%B0%20%D0%93%D1%80%D0%B0%D0%B4%D0%B8%D0%B5%D0%BD%D1%82%D0%B0%20%D1%80%D0%BE%D1%81%D1%82%D0%B0.pdf) |
-| ⚙️ **MTS True Tech Hack** <br/><sub>2026 · ML validation and architecture</sub> | <img src="./assets/achievement-mts.svg" alt="Finalist / Top 15; F1 0.68 to 0.84; manual review −40%" width="320" /> | [📄 Certificate](./achievements/certificate-МТС-True-Tech-Hack-2026.pdf) |
-| 👁️ **IT Academy Hackathon — Find Yourself in Big Data** <br/><sub>2026 · Video OCR and parallel processing</sub> | <img src="./assets/achievement-ocr.svg" alt="Recall 67% to 89%; runtime 15 to 6 min" width="320" /> | [📄 Participation certificate](./achievements/%D0%A5%D0%B0%D0%BA%D0%B0%D1%82%D0%BE%D0%BD_%D0%98%D0%A2_%D0%90%D0%BA%D0%B0%D0%B4%D0%B5%D0%BC%D0%B8%D0%B8_2026_%D0%A1%D0%B5%D1%80%D1%82%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%82_%D1%83%D1%87%D0%B0%D1%81%D1%82%D0%BD%D0%B8%D0%BA%D0%B0_%D0%A5%D0%B0%D0%BA%D0%B0%D1%82%D0%BE%D0%BD%D0%B0_%D0%98%D0%A2_%D0%90%D0%BA%D0%B0%D0%B4%D0%B5%D0%BC%D0%B8%D0%B8.pdf) |
+| <img src="./assets/achievement-stepik-title.svg" alt="Stepik — Neural Networks and Computer Vision; Russian and English certificate editions" width="320" /> | <img src="./assets/achievement-stepik-highlight.svg" alt="Course completion; neural networks and computer vision" width="320" /> | [📄 Russian certificate](./achievements/stepik-certificate-50352-027e10e.pdf) · [📄 English certificate](./achievements/stepik-certificate-50352-027e10e_en.pdf) |
+| <img src="./assets/achievement-essay-title.svg" alt="IV International English Essay Contest; 2025; essay on social media and digital addiction" width="320" /> | <img src="./assets/achievement-essay-highlight.svg" alt="1st place; 1st Degree Diploma" width="320" /> | [📄 View diploma](./achievements/diploma-KGEU-1st-degree-2025.pdf) |
+| <img src="./assets/achievement-arena-title.svg" alt="ArenaData; 2026; Named entity recognition" width="320" /> | <img src="./assets/achievement-arena.svg" alt="Top 6; precision 0.94; recall 0.91; 4.3× faster" width="320" /> | [📄 Certificate](./achievements/ARENADATA_certificate.pdf) |
+| <img src="./assets/achievement-x5-title.svg" alt="X5 Growth Gradient; 2026; Time-series forecasting" width="320" /> | <img src="./assets/achievement-x5.svg" alt="Round 1: Top 13 / 350, RMSE 0.093; Round 2: Top 23 / 300" width="320" /> | [📄 R1 results](./achievements/%D0%A0%D0%B5%D0%B7%D1%83%D0%BB%D1%8C%D1%82%D0%B0%D1%82%D1%8B%201%20%D1%8D%D1%82%D0%B0%D0%BF%D0%B0%20%D0%93%D1%80%D0%B0%D0%B4%D0%B8%D0%B5%D0%BD%D1%82%20%D1%80%D0%BE%D1%81%D1%82%D0%B0.pdf) · [📄 R2 results](./achievements/%D0%A0%D0%B5%D0%B7%D1%83%D0%BB%D1%8C%D1%82%D0%B0%D1%82%D1%8B%202%20%D1%8D%D1%82%D0%B0%D0%BF%D0%B0%20%D0%93%D1%80%D0%B0%D0%B4%D0%B8%D0%B5%D0%BD%D1%82%D0%B0%20%D1%80%D0%BE%D1%81%D1%82%D0%B0.pdf) |
+| <img src="./assets/achievement-mts-title.svg" alt="MTS True Tech Hack; 2026; ML validation and architecture" width="320" /> | <img src="./assets/achievement-mts.svg" alt="Finalist / Top 15; F1 0.68 to 0.84; manual review −40%" width="320" /> | [📄 Certificate](./achievements/certificate-МТС-True-Tech-Hack-2026.pdf) |
+| <img src="./assets/achievement-ocr-title.svg" alt="IT Academy Hackathon — Find Yourself in Big Data; 2026; Video OCR and parallel processing" width="320" /> | <img src="./assets/achievement-ocr.svg" alt="Recall 67% to 89%; runtime 15 to 6 min" width="320" /> | [📄 Participation certificate](./achievements/%D0%A5%D0%B0%D0%BA%D0%B0%D1%82%D0%BE%D0%BD_%D0%98%D0%A2_%D0%90%D0%BA%D0%B0%D0%B4%D0%B5%D0%BC%D0%B8%D0%B8_2026_%D0%A1%D0%B5%D1%80%D1%82%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%82_%D1%83%D1%87%D0%B0%D1%81%D1%82%D0%BD%D0%B8%D0%BA%D0%B0_%D0%A5%D0%B0%D0%BA%D0%B0%D1%82%D0%BE%D0%BD%D0%B0_%D0%98%D0%A2_%D0%90%D0%BA%D0%B0%D0%B4%D0%B5%D0%BC%D0%B8%D0%B8.pdf) |
 
 <div align="center">
   <a href="./achievements/"><img src="https://img.shields.io/badge/BROWSE-ALL_ORIGINAL_DOCUMENTS-A78BFA?style=for-the-badge&amp;logo=github&amp;logoColor=white&amp;labelColor=101326" alt="Browse original certificates, diplomas and competition results" /></a>
@@ -80,19 +92,15 @@ A selection of competition results, engineering outcomes, and their **original s
 
 ## Open datasets
 
-<table>
-  <tr>
-    <td valign="top" width="70%">
-      <h3>📦 SherlockBench — Windows Workload Telemetry</h3>
-      <p>An open Windows workload telemetry dataset, available on <b>Kaggle</b> and <b>Hugging Face</b>.</p>
-      <p><a href="https://www.kaggle.com/datasets/fireaideveloper/sherlockbench-windows-workload-telemetry">View on Kaggle ↗</a> &nbsp;·&nbsp; <a href="https://huggingface.co/datasets/fireaideveloper/SherlockBench">View on Hugging Face ↗</a></p>
-    </td>
-    <td align="center" valign="middle" width="30%">
-      <strong>1000+<br/>DOWNLOADS</strong><br/>
-      <sub>Combined across both platforms</sub>
-    </td>
-  </tr>
-</table>
+<div align="center">
+  <img src="./assets/sherlockbench.svg" alt="SherlockBench telemetry and dataset distribution workflow." width="100%" />
+  <p>
+    <a href="https://www.kaggle.com/datasets/fireaideveloper/sherlockbench-windows-workload-telemetry"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fwww.kaggle.com%2Fapi%2Fv1%2Fdatasets%2Flist%3Fsearch%3Dsherlockbench-windows-workload-telemetry&amp;query=%24%5B%3F(%40.ref%3D%3D'fireaideveloper%2Fsherlockbench-windows-workload-telemetry')%5D.downloadCount&amp;label=Kaggle%20downloads&amp;color=38BDF8&amp;style=flat-square&amp;cacheSeconds=3600" alt="Kaggle downloads (API)" /></a>
+    <a href="https://huggingface.co/datasets/fireaideveloper/SherlockBench"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fhuggingface.co%2Fapi%2Fdatasets%2Ffireaideveloper%2FSherlockBench%3Fexpand%5B%5D%3DdownloadsAllTime&amp;query=%24.downloadsAllTime&amp;label=HF%20all-time%20downloads&amp;color=A78BFA&amp;style=flat-square&amp;cacheSeconds=3600" alt="Hugging Face all-time downloads (API)" /></a>
+  </p>
+  <p><a href="https://www.kaggle.com/datasets/fireaideveloper/sherlockbench-windows-workload-telemetry">View on Kaggle ↗</a> &nbsp;·&nbsp; <a href="https://huggingface.co/datasets/fireaideveloper/SherlockBench">View on Hugging Face ↗</a></p>
+  <sub>Download badges query public APIs and are cached by Shields.io; provider errors may temporarily make a count unavailable. The previously reported combined milestone was 1000+ downloads.</sub>
+</div>
 
 
 <div align="center">
