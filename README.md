@@ -101,7 +101,9 @@ A selection of competition results, engineering outcomes, and their **original s
     </td>
     <td align="center" valign="middle" width="30%">
       <strong>1000+<br/>DOWNLOADS</strong><br/>
-      <sub>Combined across both platforms</sub>
+      <sub>Combined across both platforms</sub><br/><br/>
+      <a href="https://huggingface.co/datasets/fireaideveloper/SherlockBench"><img src="https://img.shields.io/badge/dynamic/json?url=https:%2F%2Fhuggingface.co%2Fapi%2Fdatasets%2Ffireaideveloper%2FSherlockBench?expand%255B%255D=downloads%26expand%255B%255D=downloadsAllTime&amp;query=$.downloadsAllTime&amp;label=Hugging+Face+Downloads&amp;color=FFD21E&amp;logo=huggingface&amp;style=for-the-badge" alt="Hugging Face all-time downloads" /></a><br/>
+      <a href="https://www.kaggle.com/datasets/fireaideveloper/sherlockbench-windows-workload-telemetry"><img src="https://img.shields.io/badge/dynamic/json?url=https:%2F%2Fwww.kaggle.com%2Fapi%2Fv1%2Fdatasets%2Fview%2Ffireaideveloper%2Fsherlockbench-windows-workload-telemetry&amp;query=$.downloadCount&amp;label=Kaggle+Downloads&amp;color=20BEFF&amp;logo=kaggle&amp;style=for-the-badge" alt="Kaggle all-time downloads" /></a>
     </td>
   </tr>
 </table>
