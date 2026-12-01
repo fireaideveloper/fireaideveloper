@@ -1,12 +1,14 @@
 <!--
   KIRILL IVANOV — GITHUB PROFILE
   Theme: ultraviolet / midnight
-  The banner lives in assets/hero.svg. Keep that file in the same repository.
+  Animated assets are local SVGs; no scripts or external animation services are required.
   Project results are based on the achievements supplied by the profile owner.
 -->
 
 <div align="center">
-  <img src="./assets/hero.svg" alt="Kirill Ivanov — AI / ML Developer. Computer Vision, NLP and ML Engineering." width="100%" />
+  <img src="./assets/hero.svg" alt="Kirill Ivanov — AI / ML Developer. Adaptive neural network." width="100%" />
+  <br />
+  <img src="./assets/terminal.svg" alt="Current engineering focus: secure MCP tooling, computer vision, ML optimization and SherlockPC." width="100%" />
 
   <br />
 
@@ -35,21 +37,19 @@ I enjoy turning complex problems into measurable improvements — faster inferen
 
 ## Impact at a glance
 
-<table>
-  <tr>
-    <td align="center" width="25%"><strong>TOP 6</strong><br /><sub>ArenaData · NER</sub></td>
-    <td align="center" width="25%"><strong>TOP 13 / 350</strong><br /><sub>X5 Growth Gradient R1</sub></td>
-    <td align="center" width="25%"><strong>1ST PLACE</strong><br /><sub>International English Essay Contest</sub></td>
-    <td align="center" width="25%"><strong>1000+ DOWNLOADS</strong><br /><sub>Dataset · Kaggle + Hugging Face</sub></td>
-  </tr>
-</table>
+<div align="center">
+  <img src="./assets/impact.svg" width="100%" alt="ArenaData Top 6; X5 Top 13/350 and Top 23/300; MTS True Tech Hack Top 15; 1000+ dataset downloads; 4.3× inference speedup; OCR recall 89%; international essay contest first place; Stepik neural networks and computer vision certificate." />
+</div>
+
+<sub>Competition placements and engineering outcomes are detailed in the [Achievements](#achievements) section below. Animated counters illustrate reported results, not live measurements.</sub>
 
 ## Featured projects
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🔗 GitHub AI MCP</h3>
+      <h3>🔗 <a href="https://github.com/fireaideveloper/GitHub-AI-MCP">GitHub AI MCP</a></h3>
+      <p><a href="https://github.com/fireaideveloper/GitHub-AI-MCP"><img src="./assets/project-mcp.svg" alt="Illustrative request flow from AI agent through MCP server to GitHub and back." width="100%" /></a></p>
       <p><img src="https://img.shields.io/badge/STATUS-ACTIVE-38BDF8?style=flat-square&amp;labelColor=101326" alt="Active development" /></p>
       <p>A security-focused GitHub MCP integration for AI agents: repository operations, task branches, code review, and pull-request workflows.</p>
       <p><code>Python</code> <code>MCP</code> <code>Git</code> <code>GitHub API</code> <code>SQLite</code></p>
@@ -57,6 +57,7 @@ I enjoy turning complex problems into measurable improvements — faster inferen
     </td>
     <td width="50%" valign="top">
       <h3>🔎 SherlockPC</h3>
+      <p><img src="./assets/project-sherlock.svg" alt="Illustrative local system telemetry, AI analysis, and diagnostics pipeline." width="100%" /></p>
       <p><img src="https://img.shields.io/badge/STATUS-ACTIVE-A78BFA?style=flat-square&amp;labelColor=101326" alt="Active development" /></p>
       <p>A local AI assistant for system monitoring, behavioral analysis, and diagnostics, built around actionable on-device signals.</p>
       <p><code>Python</code> <code>psutil</code> <code>SQLite</code> <code>OpenCV</code> <code>OCR</code></p>
