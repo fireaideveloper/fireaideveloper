@@ -45,8 +45,8 @@ I enjoy turning complex problems into measurable improvements — faster inferen
       <sub>2026 — Present</sub>
     </td>
     <td width="50%" valign="top">
-      <h3>🔎 <a href="https://github.com/fireaideveloper/SherlockPC">SherlockPC</a></h3>
-      <p><a href="https://github.com/fireaideveloper/SherlockPC"><img src="./assets/project-sherlock.svg" alt="Illustrative local system telemetry and diagnostics pipeline." width="100%" /></a></p>
+      <h3>🔎 <a href="https://github.com/fireaideveloper/SherlockPC">StateVeyra</a></h3>
+      <p><a href="https://github.com/fireaideveloper/SherlockPC"><img src="./assets/project-sherlock.svg" alt="StateVeyra local system telemetry and diagnostics pipeline." width="100%" /></a></p>
       <p>
         <a href="https://github.com/fireaideveloper/SherlockPC/releases/tag/v0.1"><img src="https://img.shields.io/github/v/release/fireaideveloper/SherlockPC?label=Release&amp;style=flat-square&amp;color=38BDF8" alt="Published GitHub release"></a>
         <a href="https://github.com/fireaideveloper/SherlockPC/actions/workflows/quality.yml"><img src="https://github.com/fireaideveloper/SherlockPC/actions/workflows/quality.yml/badge.svg?branch=main" alt="Source quality checks"></a>
@@ -55,7 +55,7 @@ I enjoy turning complex problems into measurable improvements — faster inferen
         <img src="https://img.shields.io/badge/UI-12_languages-A78BFA?style=flat-square" alt="12 interface languages">
         <a href="https://github.com/fireaideveloper/SherlockPC/stargazers"><img src="https://img.shields.io/github/stars/fireaideveloper/SherlockPC?style=flat-square&amp;label=Stars" alt="GitHub stars"></a>
       </p>
-      <p>Evidence-driven Windows diagnostics with local CPU, RAM, swap and process history, baseline comparisons, and explainable findings. No cloud LLM required.</p>
+      <p>StateVeyra (formerly SherlockPC): evidence-driven Windows diagnostics with local CPU, RAM, swap and process history, baseline comparisons, and explainable findings. No cloud LLM required.</p>
       <p><code>Python</code> <code>Rust</code> <code>Tauri</code> <code>React</code> <code>SQLite</code> <code>psutil</code></p>
       <sub>2026 — Present</sub>
     </td>
