@@ -47,9 +47,16 @@ I enjoy turning complex problems into measurable improvements — faster inferen
     <td width="50%" valign="top">
       <h3>🔎 <a href="https://github.com/fireaideveloper/SherlockPC">SherlockPC</a></h3>
       <p><a href="https://github.com/fireaideveloper/SherlockPC"><img src="./assets/project-sherlock.svg" alt="Illustrative local system telemetry and diagnostics pipeline." width="100%" /></a></p>
-      <p><img src="https://img.shields.io/badge/STATUS-ACTIVE-A78BFA?style=flat-square&amp;labelColor=101326" alt="Active development" /></p>
-      <p>A local system monitoring and diagnostics application that compares saved CPU, memory, swap, and process measurements using deterministic checks, with evidence and reasoning traces. No cloud LLM required.</p>
-      <p><code>Python</code> <code>psutil</code> <code>SQLite</code> <code>OpenCV</code> <code>OCR</code></p>
+      <p>
+        <a href="https://github.com/fireaideveloper/SherlockPC/releases/tag/v0.1"><img src="https://img.shields.io/github/v/release/fireaideveloper/SherlockPC?label=Release&amp;style=flat-square&amp;color=38BDF8" alt="Published GitHub release"></a>
+        <a href="https://github.com/fireaideveloper/SherlockPC/actions/workflows/quality.yml"><img src="https://github.com/fireaideveloper/SherlockPC/actions/workflows/quality.yml/badge.svg?branch=main" alt="Source quality checks"></a>
+        <a href="https://github.com/fireaideveloper/SherlockPC/releases/download/v0.1/SherlockPC-v0.1-Setup.exe"><img src="https://img.shields.io/badge/Windows-x64-0078D4?style=flat-square&amp;logo=windows" alt="Windows installer"></a>
+        <img src="https://img.shields.io/badge/Processing-Local-34D399?style=flat-square" alt="Local processing">
+        <img src="https://img.shields.io/badge/UI-12_languages-A78BFA?style=flat-square" alt="12 interface languages">
+        <a href="https://github.com/fireaideveloper/SherlockPC/stargazers"><img src="https://img.shields.io/github/stars/fireaideveloper/SherlockPC?style=flat-square&amp;label=Stars" alt="GitHub stars"></a>
+      </p>
+      <p>Evidence-driven Windows diagnostics with local CPU, RAM, swap and process history, baseline comparisons, and explainable findings. No cloud LLM required.</p>
+      <p><code>Python</code> <code>Rust</code> <code>Tauri</code> <code>React</code> <code>SQLite</code> <code>psutil</code></p>
       <sub>2026 — Present</sub>
     </td>
   </tr>
