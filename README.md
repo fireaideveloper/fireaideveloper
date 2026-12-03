@@ -1,7 +1,7 @@
 <!--
   KIRILL IVANOV — GITHUB PROFILE
   Theme: ultraviolet / midnight
-  Animated assets are local SVGs; no scripts or external animation services are required.
+  Visual assets are local SVGs; no scripts or external animation services are required.
   Project results are based on the achievements supplied by the profile owner.
 -->
 
@@ -46,9 +46,9 @@ I enjoy turning complex problems into measurable improvements — faster inferen
     </td>
     <td width="50%" valign="top">
       <h3>🔎 <a href="https://github.com/fireaideveloper/SherlockPC">SherlockPC</a></h3>
-      <p><a href="https://github.com/fireaideveloper/SherlockPC"><img src="./assets/project-sherlock.svg" alt="Illustrative local system telemetry, AI analysis, and diagnostics pipeline." width="100%" /></a></p>
+      <p><a href="https://github.com/fireaideveloper/SherlockPC"><img src="./assets/project-sherlock.svg" alt="Illustrative local system telemetry and diagnostics pipeline." width="100%" /></a></p>
       <p><img src="https://img.shields.io/badge/STATUS-ACTIVE-A78BFA?style=flat-square&amp;labelColor=101326" alt="Active development" /></p>
-      <p>A local AI assistant for system monitoring, behavioral analysis, and diagnostics, built around actionable on-device signals.</p>
+      <p>A local system monitoring and diagnostics application that compares saved CPU, memory, swap, and process measurements using deterministic checks, with evidence and reasoning traces. No cloud LLM required.</p>
       <p><code>Python</code> <code>psutil</code> <code>SQLite</code> <code>OpenCV</code> <code>OCR</code></p>
       <sub>2026 — Present</sub>
     </td>
