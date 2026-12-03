@@ -83,7 +83,7 @@ Competition results, engineering outcomes and supporting documents.
 <table>
   <tr>
     <td valign="top" width="70%">
-      <h3>📦 SherlockBench — Windows Workload Telemetry</h3>
+      <h3>📦 Windows Workload Telemetry</h3>
       <p>An open Windows workload telemetry dataset, available on <b>Kaggle</b> and <b>Hugging Face</b>.</p>
       <p><a href="https://www.kaggle.com/datasets/fireaideveloper/sherlockbench-windows-workload-telemetry">View on Kaggle ↗</a> &nbsp;·&nbsp; <a href="https://huggingface.co/datasets/fireaideveloper/SherlockBench">View on Hugging Face ↗</a></p>
     </td>
